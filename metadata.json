@@ -1,0 +1,6 @@
+{
+  "name": "Biotech Deficiency Prediction",
+  "description": "Multimodal Non-Invasive Deficiency Prediction System Using Facial, Nail and Behavioral Biomarkers. AI-powered health screening.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
